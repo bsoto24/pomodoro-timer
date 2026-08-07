@@ -1,0 +1,16 @@
+const els = {
+  timeDisplay: document.getElementById('timeDisplay'),
+  ringProgress: document.querySelector('.ring-progress'),
+  startPauseBtn: document.getElementById('startPauseBtn'),
+  resetBtn: document.getElementById('resetBtn'),
+  skipBtn: document.getElementById('skipBtn'),
+  tabs: document.querySelectorAll('.tab'),
+  sessionsToday: document.getElementById('sessionsToday'),
+  totalFocusTime: document.getElementById('totalFocusTime'),
+  streak: document.getElementById('streak'),
+  historyList: document.getElementById('historyList'),
+  focusMinutes: document.getElementById('focusMinutes'),
+  shortMinutes: document.getElementById('shortMinutes'),
+  longMinutes: document.getElementById('longMinutes'),
+  longEvery: document.getElementById('longEvery'),
+};

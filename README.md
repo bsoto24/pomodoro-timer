@@ -23,4 +23,10 @@ open index.html
 
 - `index.html` — markup and layout
 - `style.css` — styling and light/dark theme support
-- `script.js` — timer logic, stats tracking, and persistence
+- `js/constants.js` — shared constants (colors, labels, ring circumference)
+- `js/dom.js` — cached DOM element references
+- `js/storage.js` — settings and daily history persistence (`localStorage`)
+- `js/notifications.js` — completion sound and browser notifications
+- `js/stats.js` — daily stats and history rendering
+- `js/timer.js` — timer state and countdown logic
+- `js/main.js` — event wiring and app initialization (loaded last)
